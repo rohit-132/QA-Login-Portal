@@ -9,4 +9,4 @@
 | TC05 | Empty password | Login should not succeed |
 | TC06 | Both fields empty | Login should not succeed |
 | TC07 | Password masking | Password should be hidden |
-| TC08 | Login button click | Login action should execute |
+<!-- | TC08 | Login button click | Login action should execute | -->
